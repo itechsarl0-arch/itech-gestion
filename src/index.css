@@ -1,0 +1,14 @@
+/* Reset minimaliste pour laisser place à global.css */
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
